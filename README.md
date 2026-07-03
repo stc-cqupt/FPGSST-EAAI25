@@ -1,6 +1,6 @@
 # FPGSST-EAAI25
 
-Frequency-prompt guided spectral–spatial transformer for hyperspectral image classification
+The codes for: Frequency-prompt guided spectral–spatial transformer for hyperspectral image classification, Engineering Applications of Artificial Intelligence 2025
 
 @article{DBLP:journals/eaai/SongMZQYG25,
   author       = {Tiecheng Song and
